@@ -1,0 +1,8 @@
+# The binary plugin of the native modules for an official reasonrd (compiler
+# plan 0024):
+#
+#   reasonr-build -f plugin.yaml --host $(which reasonrd) -o pilot-geo.so
+#   reasonrd --plugin pilot-geo.so test ../pilot-model/src
+module: example.com/pilot-geo/plugin
+plugins:
+  - github.com/tycheg/pilot-geo/native v0.7.3

@@ -1,0 +1,11 @@
+# The native module Earth: distances and bearings on a spherical Earth of
+# radius 6371.0088 km (compiler plan 0030). The functions are Go code linked
+# into the engine: a binary that runs a model with this module imports
+# github.com/tycheg/pilot-geo/native. The pilot's bounded context Geo has
+# the cities and regions; Earth is the geometry.
+
+native Earth
+  ## The great-circle distance between two points in kilometers
+  distanceKm(lat1 float, lon1 float, lat2 float, lon2 float) float
+  ## The initial bearing from the first point to the second, 0 to 360 degrees from north
+  bearing(lat1 float, lon1 float, lat2 float, lon2 float) float

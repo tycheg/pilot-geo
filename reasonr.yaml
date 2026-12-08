@@ -1,0 +1,5 @@
+# A ReasonR module of the pilot: the native modules Earth (distances and
+# bearings) and H3 (the hexagonal grid). Their functions are Go code in
+# native/, which a binary links (README).
+module: github.com/tycheg/pilot-geo
+src: src

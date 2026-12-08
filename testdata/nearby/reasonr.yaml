@@ -1,0 +1,8 @@
+# A project that uses the modules: units searched by the H3 cells near a
+# point, and how far and which way a unit is from it.
+module: example.com/nearby
+src: src
+requires:
+  github.com/tycheg/pilot-geo: v0.1.0
+replace:
+  github.com/tycheg/pilot-geo: ../..
